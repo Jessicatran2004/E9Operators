@@ -1,0 +1,14 @@
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/bin/Debug/net9.0/E9Operators
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/bin/Debug/net9.0/E9Operators.deps.json
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/bin/Debug/net9.0/E9Operators.runtimeconfig.json
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/bin/Debug/net9.0/E9Operators.dll
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/bin/Debug/net9.0/E9Operators.pdb
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/obj/Debug/net9.0/E9Operators.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/obj/Debug/net9.0/E9Operators.AssemblyInfoInputs.cache
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/obj/Debug/net9.0/E9Operators.AssemblyInfo.cs
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/obj/Debug/net9.0/E9Operators.csproj.CoreCompileInputs.cache
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/obj/Debug/net9.0/E9Operators.dll
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/obj/Debug/net9.0/refint/E9Operators.dll
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/obj/Debug/net9.0/E9Operators.pdb
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/obj/Debug/net9.0/E9Operators.genruntimeconfig.cache
+/Users/jessicatran/projekt/jessicaprojekt/E9Operators/obj/Debug/net9.0/ref/E9Operators.dll

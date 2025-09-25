@@ -1,0 +1,14 @@
+/Users/jessicatran/projekt/jessicaprojekt/finalex/bin/Debug/net9.0/finalex
+/Users/jessicatran/projekt/jessicaprojekt/finalex/bin/Debug/net9.0/finalex.deps.json
+/Users/jessicatran/projekt/jessicaprojekt/finalex/bin/Debug/net9.0/finalex.runtimeconfig.json
+/Users/jessicatran/projekt/jessicaprojekt/finalex/bin/Debug/net9.0/finalex.dll
+/Users/jessicatran/projekt/jessicaprojekt/finalex/bin/Debug/net9.0/finalex.pdb
+/Users/jessicatran/projekt/jessicaprojekt/finalex/obj/Debug/net9.0/finalex.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jessicatran/projekt/jessicaprojekt/finalex/obj/Debug/net9.0/finalex.AssemblyInfoInputs.cache
+/Users/jessicatran/projekt/jessicaprojekt/finalex/obj/Debug/net9.0/finalex.AssemblyInfo.cs
+/Users/jessicatran/projekt/jessicaprojekt/finalex/obj/Debug/net9.0/finalex.csproj.CoreCompileInputs.cache
+/Users/jessicatran/projekt/jessicaprojekt/finalex/obj/Debug/net9.0/finalex.dll
+/Users/jessicatran/projekt/jessicaprojekt/finalex/obj/Debug/net9.0/refint/finalex.dll
+/Users/jessicatran/projekt/jessicaprojekt/finalex/obj/Debug/net9.0/finalex.pdb
+/Users/jessicatran/projekt/jessicaprojekt/finalex/obj/Debug/net9.0/finalex.genruntimeconfig.cache
+/Users/jessicatran/projekt/jessicaprojekt/finalex/obj/Debug/net9.0/ref/finalex.dll
